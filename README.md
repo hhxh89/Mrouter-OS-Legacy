@@ -1,4 +1,6 @@
-# Mrouter-OS v1.0.0
+# Mrouter-OS v1.0.0 — OpenWrt legacy archive
+
+> **Historical archive:** the original OpenWrt release was published on 12 September 2026. The original Git history and release tag are preserved. This repository is not the current Debian-based mRouter OS development tree and is not maintained for current security fixes. Use this old release for historical reference or isolated lab testing, not production.
 
 Mrouter-OS is a package-first OpenWrt 25.12.5 router experience. It keeps OpenWrt underneath, but replaces the everyday management experience with a simpler Mrouter interface for Internet, clients, VPN, protection, services and advanced administration.
 
@@ -8,7 +10,7 @@ Run as `root` on a supported OpenWrt 25.12.5 x86-64 router:
 
 ```bash
 wget -O /tmp/install-mrouter.sh \
-  https://raw.githubusercontent.com/hhxh89/Mrouter-OS/main/install-mrouter.sh
+  https://raw.githubusercontent.com/hhxh89/Mrouter-OS-Legacy/main/install-mrouter.sh
 
 sh /tmp/install-mrouter.sh
 ```
@@ -37,7 +39,7 @@ If you already use a custom DNS setup, review or back up `/etc/config/dhcp` befo
 
 ### Manual install
 
-If you prefer to inspect and install the release packages yourself, download the five APK files and `SHA256SUMS` from the [v1.0.0 release](https://github.com/hhxh89/Mrouter-OS/releases/tag/v1.0.0), verify the checksums, then install the APKs together with `apk add --allow-untrusted`.
+If you prefer to inspect and install the release packages yourself, download the five APK files and `SHA256SUMS` from the [v1.0.0 release](https://github.com/hhxh89/Mrouter-OS-Legacy/releases/tag/v1.0.0), verify the checksums, then install the APKs together with `apk add --allow-untrusted`.
 
 ## v1 principles
 
